@@ -1,0 +1,2 @@
+Dallas   events ██ 2 | delivered 0
+Irving   events ██ 2 | delivered 2
