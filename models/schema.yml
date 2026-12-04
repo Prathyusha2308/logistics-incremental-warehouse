@@ -1,0 +1,10 @@
+version: 2
+models:
+  - name: shipment_events
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: ingest_seq
+        data_tests: [unique, not_null]
+      - name: shipment_id
+        data_tests: [not_null]
