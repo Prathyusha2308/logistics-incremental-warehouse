@@ -16,4 +16,8 @@ Dallas   events ██ 2 | delivered 0
 Irving   events ██ 2 | delivered 2
 ```
 
+![Dallas has two events and zero deliveries. Irving has two events and two deliveries.](docs/sample-hub-metrics.png)
+
+Chart calculated from the seed and the verifier’s appended event, then checked against the expected hub totals above.
+
 A delivery can have an old business timestamp and still load when it arrives with a newer ingestion sequence. Historical changes at or below the watermark require a full refresh. The demo assumes a serialized load and stable integer sequence values.
