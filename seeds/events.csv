@@ -1,0 +1,4 @@
+event_id,shipment_id,hub,status,ingest_seq
+1,S1,Dallas,dispatched,1
+2,S1,Irving,delivered,2
+3,S2,Dallas,dispatched,3
